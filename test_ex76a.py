@@ -2,6 +2,7 @@ __author__ = "Высоцкая И.Д."
 'Модуль с тестами'
 
 from func_ex76a import * # подключаем модуль с функциями
+import pytest
 
 """Тесты"""
 def test():
